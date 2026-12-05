@@ -2,6 +2,9 @@
   "name": "gotanda-portfolio",
   "compatibility_date": "2026-12-05",
   "workers_dev": true,
+  "routes": [
+    { "pattern": "kengot.dev/*", "zone_name": "kengot.dev" }
+  ],
   "assets": {
     "directory": "./.cloudflare-assets"
   }
